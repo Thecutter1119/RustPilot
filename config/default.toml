@@ -1,0 +1,10 @@
+mode = "normal"
+idle = 5
+normal = 2
+intensive = 1
+process_seconds = 10
+volume_seconds = 15
+top = 5
+history_seconds = 300
+capacity = 300
+history_bytes = 4194304

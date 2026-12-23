@@ -1,0 +1,11 @@
+[package]
+name="rustpilot-platform"
+version.workspace=true
+edition.workspace=true
+license.workspace=true
+
+[dependencies]
+rustpilot-core.workspace=true
+sysinfo={version="0.37",default-features=false,features=["system","disk","network"]}
+[target.'cfg(windows)'.dependencies]
+windows={version="0.62",features=["Win32_System_Performance","Win32_System_ProcessStatus","Win32_System_Threading"]}

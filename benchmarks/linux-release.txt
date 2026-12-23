@@ -1,0 +1,33 @@
+{"mode":"normal","idle":5,"normal":2,"intensive":1,"process_seconds":10,"volume_seconds":15,"top":5,"history_seconds":300,"capacity":300,"history_bytes":4194304}
+{"os":"Linux (Debian GNU/Linux 13)","version":"6.18.64","arch":"x86_64","cpu":"AMD EPYC 9V74 80-Core Processor","physical":3,"logical":3,"ram_bytes":10452434944}
+#1 CPU —% RAM 14.00% | RustPilot 2.25 MiB —% | 18705 µs | 1 muestras 11931 B | 0 errores
+#2 CPU 67.86% RAM 15.92% | RustPilot 2.44 MiB 0.00% | 691 µs | 2 muestras 12743 B | 0 errores
+#3 CPU 68.27% RAM 17.92% | RustPilot 2.44 MiB 0.00% | 585 µs | 3 muestras 13558 B | 0 errores
+#4 CPU 68.06% RAM 19.18% | RustPilot 2.44 MiB 0.00% | 588 µs | 4 muestras 14370 B | 0 errores
+#5 CPU 68.06% RAM 20.47% | RustPilot 2.44 MiB 0.00% | 542 µs | 5 muestras 15185 B | 0 errores
+#6 CPU 68.48% RAM 20.17% | RustPilot 2.44 MiB 0.00% | 9387 µs | 6 muestras 16999 B | 0 errores
+#7 CPU 68.37% RAM 21.04% | RustPilot 2.45 MiB 0.00% | 642 µs | 7 muestras 17819 B | 0 errores
+#8 CPU 67.96% RAM 21.72% | RustPilot 2.45 MiB 0.00% | 496 µs | 8 muestras 18637 B | 0 errores
+#9 CPU 70.29% RAM 22.04% | RustPilot 2.45 MiB 0.00% | 872 µs | 9 muestras 20081 B | 0 errores
+#10 CPU 67.96% RAM 23.33% | RustPilot 2.45 MiB 0.00% | 733 µs | 10 muestras 20898 B | 0 errores
+#11 CPU 68.01% RAM 24.08% | RustPilot 2.45 MiB 0.00% | 3969 µs | 11 muestras 22713 B | 0 errores
+#12 CPU 67.75% RAM 23.92% | RustPilot 2.45 MiB 0.00% | 1129 µs | 12 muestras 23530 B | 0 errores
+#13 CPU 47.45% RAM 24.28% | RustPilot 2.45 MiB 0.00% | 558 µs | 13 muestras 24349 B | 0 errores
+#14 CPU 44.24% RAM 25.40% | RustPilot 2.45 MiB 0.00% | 1274 µs | 14 muestras 25167 B | 0 errores
+#15 CPU 65.04% RAM 26.24% | RustPilot 2.45 MiB 0.00% | 517 µs | 15 muestras 25987 B | 0 errores
+#16 CPU 58.43% RAM 19.75% | RustPilot 2.45 MiB 0.00% | 10494 µs | 16 muestras 27796 B | 0 errores
+#17 CPU 60.53% RAM 15.01% | RustPilot 2.45 MiB 0.17% | 758 µs | 17 muestras 29241 B | 0 errores
+#18 CPU 66.45% RAM 14.76% | RustPilot 2.45 MiB 0.00% | 653 µs | 18 muestras 30055 B | 0 errores
+#19 CPU 24.56% RAM 13.58% | RustPilot 2.45 MiB 0.32% | 13251 µs | 19 muestras 30886 B | 0 errores
+#20 CPU 19.74% RAM 13.15% | RustPilot 2.45 MiB 0.16% | 8766 µs | 20 muestras 31712 B | 0 errores
+#21 CPU 21.17% RAM 12.73% | RustPilot 2.45 MiB 0.16% | 10741 µs | 21 muestras 33547 B | 0 errores
+#22 CPU 15.85% RAM 12.35% | RustPilot 2.45 MiB 0.16% | 7837 µs | 22 muestras 34371 B | 0 errores
+#23 CPU 16.67% RAM 11.67% | RustPilot 2.45 MiB 0.16% | 12058 µs | 23 muestras 35203 B | 0 errores
+#24 CPU 14.77% RAM 11.58% | RustPilot 2.45 MiB 0.32% | 13522 µs | 24 muestras 36029 B | 0 errores
+#25 CPU 16.42% RAM 11.49% | RustPilot 2.45 MiB 0.16% | 7949 µs | 25 muestras 37480 B | 0 errores
+#26 CPU 17.37% RAM 11.29% | RustPilot 2.45 MiB 0.16% | 10743 µs | 26 muestras 39314 B | 0 errores
+#27 CPU 16.42% RAM 11.28% | RustPilot 2.46 MiB 0.33% | 7340 µs | 27 muestras 40140 B | 0 errores
+#28 CPU 18.30% RAM 11.28% | RustPilot 2.46 MiB 0.16% | 7174 µs | 28 muestras 40969 B | 0 errores
+#29 CPU 21.79% RAM 11.22% | RustPilot 2.45 MiB 0.16% | 9871 µs | 29 muestras 41795 B | 0 errores
+#30 CPU 22.99% RAM 11.22% | RustPilot 2.45 MiB 0.16% | 7106 µs | 30 muestras 42625 B | 0 errores
+{"elapsed_s":60.002819576,"history_bytes":42625,"stats":{"capture_max_us":18705,"cpu_avg":0.08966534699632883,"cpu_peak":0.32573288679122925,"errors":0,"overruns":0,"ram_peak":2576384,"samples":30},"stored":30}
